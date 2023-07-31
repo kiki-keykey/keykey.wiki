@@ -1,5 +1,3 @@
-# Coding-convention
-
 ## 기본 네이밍 컨벤션
 폴더 네이밍은 소문자로만 구성되어야 한다
 `lib/dom` `js/common`
